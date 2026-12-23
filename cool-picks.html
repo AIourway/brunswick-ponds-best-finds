@@ -18,7 +18,21 @@ h1{color:var(--navy);line-height:1.25}h3{color:var(--navy2);margin-top:1.6rem}
 .checklist{background:#f3ecdd;border-left:4px solid var(--copper);padding:1rem 1.4rem;border-radius:6px}
 footer{background:var(--navy);color:#c9d6e2;text-align:center;padding:1.6rem 1.2rem;font-size:.9rem}
 footer a{color:#fff}.disclosure{font-style:italic}
-</style></head><body>
+</style>
+<style id="full-website">
+main{max-width:1240px;padding:2rem 2rem 3.5rem}
+main{display:block}
+.hero-images{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.hero-images img{height:340px;object-fit:cover}
+header{padding:3rem 1.5rem 2.2rem}header .brand{font-size:3rem}
+nav{position:sticky;top:0;z-index:10}
+h1{font-size:2.4rem;text-align:center}
+main>h2{font-size:1.9rem;color:var(--navy);border-bottom:3px solid var(--copper);padding-bottom:.4rem;margin:2.4rem 0 1rem;clear:both}
+.card{display:inline-block;vertical-align:top;width:calc(33.333% - 14px);margin:7px;min-height:230px}
+@media(max-width:900px){.card{width:calc(50% - 14px)}.hero-images{grid-template-columns:1fr}.hero-images img{height:auto}}
+@media(max-width:560px){.card{width:100%;margin:7px 0}header .brand{font-size:2rem}main{padding:1.2rem 1rem 3rem}}
+</style>
+</head><body>
 <header><p class="brand">Brunswick Pond's <span>Best Finds</span></p>
 <p>Practical recommendations for curious families and science classrooms, from a California science educator.</p></header>
 <nav><a href="index.html">Home</a><a href="cool-picks.html">Best Finds</a><a href="about.html">About</a><a href="disclosure.html">Disclosure</a></nav>
